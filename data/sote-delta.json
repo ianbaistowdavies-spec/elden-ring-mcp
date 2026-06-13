@@ -1,0 +1,139 @@
+{
+  "version": 1,
+  "generated": "2026-05-21",
+  "source_note": "Hand-curated seed of headline Shadow of the Erdtree weapons. Stats verified against eldenring.wiki.fextralife.com via the Claude WebFetch tool on the date above. Field names normalised to the fanapis short form (Phy/Mag/Fire/Ligt/Holy/Crit for attack, Str/Dex/Int/Fai/Arc for scaling and requirements). +0 base unupgraded values. To extend: add another item object to the items array, then `npm run load-sote`. This file is the source of truth for SotE content; data/elden-ring.db is regenerable from it plus the fanapis bootstrap.",
+  "items": [
+    {
+      "id": "sote:backhand-blade",
+      "entityType": "weapon",
+      "name": "Backhand Blade",
+      "category": "Backhand Blade",
+      "weight": 2.0,
+      "attack": [{"name": "Phy", "amount": 105}, {"name": "Crit", "amount": 100}],
+      "requirements": [{"name": "Str", "amount": 10}, {"name": "Dex", "amount": 13}],
+      "scaling": [{"name": "Str", "scaling": "D"}, {"name": "Dex", "scaling": "D"}],
+      "description": "Curved blade wielded with a backhand grip. A type of weapon wielded by hornsent for generations. The style of combat associated with this weapon is marked by spinning slashes and gouging thrust attacks.",
+      "moveset": "Default skill: Blind Spot — steps offline into the target's blind side, ash of war is a guard-counter setup. R1 chains feature spinning slashes and gouging thrusts."
+    },
+    {
+      "id": "sote:smithscript-cirque",
+      "entityType": "weapon",
+      "name": "Smithscript Cirque",
+      "category": "Backhand Blade",
+      "weight": 2.0,
+      "attack": [{"name": "Phy", "amount": 100}, {"name": "Crit", "amount": 100}],
+      "requirements": [{"name": "Str", "amount": 9}, {"name": "Dex", "amount": 14}, {"name": "Int", "amount": 11}, {"name": "Fai", "amount": 11}],
+      "scaling": [{"name": "Str", "scaling": "D"}, {"name": "Dex", "scaling": "D"}, {"name": "Int", "scaling": "E"}, {"name": "Fai", "scaling": "E"}],
+      "description": "Circular backhand blade engraved with smithscript. Strong attacks throw the blade in a curved trajectory.",
+      "moveset": "Default skill: Blind Spot. R2 / charged-R2 hurls the blade in a returning arc — distinguishes it from Backhand Blade's pure melee."
+    },
+    {
+      "id": "sote:milady",
+      "entityType": "weapon",
+      "name": "Milady",
+      "category": "Light Greatsword",
+      "weight": 6.5,
+      "attack": [{"name": "Phy", "amount": 116}, {"name": "Crit", "amount": 100}],
+      "requirements": [{"name": "Str", "amount": 12}, {"name": "Dex", "amount": 17}],
+      "scaling": [{"name": "Str", "scaling": "D"}, {"name": "Dex", "scaling": "D"}],
+      "description": "A light greatsword with blade length matching a greatsword but minimal weight. Nicknamed for its refined appearance befitting noble ladies.",
+      "moveset": "Default skill: Impaling Thrust (FP 9). Light greatswords are a new category — faster than greatswords, longer reach than longswords. Strong stance-style R2."
+    },
+    {
+      "id": "sote:bloodfiends-arm",
+      "entityType": "weapon",
+      "name": "Bloodfiend's Arm",
+      "category": "Colossal Weapon",
+      "weight": 20.0,
+      "attack": [{"name": "Phy", "amount": 147}, {"name": "Crit", "amount": 100}],
+      "requirements": [{"name": "Str", "amount": 28}, {"name": "Dex", "amount": 11}, {"name": "Arc", "amount": 16}],
+      "scaling": [{"name": "Str", "scaling": "D"}, {"name": "Dex", "scaling": "E"}, {"name": "Arc", "scaling": "D"}],
+      "description": "An arm pulled from the corpse of one of their kin, wielded as a makeshift weapon. Capable of spraying blood when executing strong attacks.",
+      "moveset": "Default skill: Endure. The only infusible colossal weapon. Slow but hard-hitting; heavy attacks spray blood and cause bleed buildup. R2 slam similar to Great Club. Pairs well with Bloodflame Blade and Bleed-affinity ash swaps."
+    },
+    {
+      "id": "sote:beast-claw",
+      "entityType": "weapon",
+      "name": "Beast Claw",
+      "category": "Beast Claws",
+      "weight": 3.0,
+      "attack": [{"name": "Phy", "amount": 98}],
+      "requirements": [{"name": "Str", "amount": 13}, {"name": "Dex", "amount": 11}],
+      "scaling": [{"name": "Str", "scaling": "D"}, {"name": "Dex", "scaling": "D"}],
+      "description": "Paired claw weapon associated with the bestial denizens of the Land of Shadow. Multi-hit moveset distinct from standard claws, with bleed buildup.",
+      "moveset": "Default skill: Savage Claws — flurry of swipes that builds bleed fast. New SotE weapon category."
+    },
+    {
+      "id": "sote:dryleaf-arts",
+      "entityType": "weapon",
+      "name": "Dryleaf Arts",
+      "category": "Hand-to-Hand Arts",
+      "weight": 1.0,
+      "attack": [{"name": "Phy", "amount": 86}],
+      "requirements": [{"name": "Str", "amount": 8}, {"name": "Dex", "amount": 8}],
+      "scaling": [{"name": "Str", "scaling": "D"}, {"name": "Dex", "scaling": "D"}],
+      "description": "A martial art combining fist strikes and kicks, taught by the Dryleaf Sect to those of worthy character.",
+      "moveset": "Default skill: Palm Blast. New Hand-to-Hand Arts category — unarmed-style attacks with kicks. Pairs naturally with Dane's Footwork for a dual-style fighter build."
+    },
+    {
+      "id": "sote:dragon-hunters-great-katana",
+      "entityType": "weapon",
+      "name": "Dragon-Hunter's Great Katana",
+      "category": "Great Katana",
+      "weight": 10.5,
+      "attack": [{"name": "Phy", "amount": 152}, {"name": "Crit", "amount": 100}],
+      "requirements": [{"name": "Str", "amount": 15}, {"name": "Dex", "amount": 20}],
+      "scaling": [{"name": "Str", "scaling": "D"}, {"name": "Dex", "scaling": "D"}],
+      "description": "Great katana with gravel stone spines along its blade, wielded by the Ancient Dragon-Man. Features anti-dragon properties.",
+      "moveset": "Default skill: Dragonwound Slash — heavy diagonal cut that deals bonus damage to dragons. Anti-dragon weapon archetype."
+    },
+    {
+      "id": "sote:great-katana",
+      "entityType": "weapon",
+      "name": "Great Katana",
+      "category": "Great Katana",
+      "weight": 9.0,
+      "attack": [{"name": "Phy", "amount": 145}, {"name": "Crit", "amount": 100}],
+      "requirements": [{"name": "Str", "amount": 14}, {"name": "Dex", "amount": 18}],
+      "scaling": [{"name": "Str", "scaling": "D"}, {"name": "Dex", "scaling": "D"}],
+      "description": "Large katana with a long, heavy blade designed for aggression, causing blood loss through its honed edge.",
+      "moveset": "Default skill: Overhead Stance — held-stance with strong R1/R2 finishers (similar to Great-Stars). Base entry for the new Great Katana category. Innate bleed buildup."
+    },
+    {
+      "id": "sote:rakshasas-great-katana",
+      "entityType": "weapon",
+      "name": "Rakshasa's Great Katana",
+      "category": "Great Katana",
+      "weight": 9.5,
+      "attack": [{"name": "Phy", "amount": 155}, {"name": "Crit", "amount": 100}],
+      "requirements": [{"name": "Str", "amount": 12}, {"name": "Dex", "amount": 27}],
+      "scaling": [{"name": "Str", "scaling": "E"}, {"name": "Dex", "scaling": "C"}],
+      "description": "A great katana with blade tempering forever stained red with blood, weapon of one who cuts down and devours.",
+      "moveset": "Default skill: Weed Cutter — wide horizontal sweep. High Dex scaling makes this a Dex-build top-tier; passive damage-taken increase on user is the trade-off."
+    },
+    {
+      "id": "sote:star-lined-sword",
+      "entityType": "weapon",
+      "name": "Star-Lined Sword",
+      "category": "Katana",
+      "weight": 5.0,
+      "attack": [{"name": "Phy", "amount": 82}, {"name": "Mag", "amount": 82}],
+      "requirements": [{"name": "Str", "amount": 10}, {"name": "Dex", "amount": 23}, {"name": "Int", "amount": 21}],
+      "scaling": [{"name": "Str", "scaling": "E"}, {"name": "Dex", "scaling": "C"}, {"name": "Int", "scaling": "D"}],
+      "description": "Sword encrusted with a line of stars fashioned from small pieces of crude glintstone. Weapon of the demi-human swordsmen. When bestowed with this weapon by their queen, the swordsmen swear to find the truth that lies at the end of the procession of stars.",
+      "moveset": "Default skill: Onze's Line of Stars — projectile sweep that scales with Int. Hybrid Dex/Int katana with innate magic damage."
+    },
+    {
+      "id": "sote:anvil-hammer",
+      "entityType": "weapon",
+      "name": "Anvil Hammer",
+      "category": "Colossal Weapon",
+      "weight": 22.0,
+      "attack": [{"name": "Phy", "amount": 131}, {"name": "Fire", "amount": 85}],
+      "requirements": [{"name": "Str", "amount": 39}, {"name": "Dex", "amount": 10}, {"name": "Int", "amount": 11}, {"name": "Fai", "amount": 20}],
+      "scaling": [{"name": "Str", "scaling": "C"}, {"name": "Dex", "scaling": "E"}, {"name": "Int", "scaling": "E"}, {"name": "Fai", "scaling": "D"}],
+      "description": "A tremendous hammer incorporating a red-hot forge anvil as its head, said to be shaped after an altar and once used in ritual.",
+      "moveset": "Default skill: Smithing Art Spears — slams the anvil and conjures fiery spears. Innate fire damage. Heavy Str-Fai colossal hammer."
+    }
+  ]
+}
