@@ -242,12 +242,21 @@ async function processFile(
   for (const [, op] of byEntity) {
     const type = normaliseEntityType(op.entity_type);
 
-    // Find or create item
+    // Find or create item. Attach the opinion only on a HIGH-CONFIDENCE match
+    // (exact or prefix) — for community opinions, mis-attaching to a loose
+    // substring match is worse than creating a typed placeholder. (The private
+    // build gated on a fuzzy-match score >= 80; findBestMatch here carries no
+    // score, so we apply the equivalent exact/prefix guard.)
     let itemId: string;
     const match = findBestMatch(db, op.entity_name, type);
+    const wanted = op.entity_name.toLowerCase();
+    const isGoodMatch =
+      !!match &&
+      (match.name.toLowerCase() === wanted ||
+        match.name.toLowerCase().startsWith(wanted));
 
-    if (match) {
-      itemId = match.id;
+    if (isGoodMatch) {
+      itemId = match!.id;
     } else {
       // Create placeholder
       const slug = slugify(op.entity_name);
