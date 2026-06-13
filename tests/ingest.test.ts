@@ -24,12 +24,18 @@ test("loadConfig throws a helpful error when the config is missing", () => {
   }
 });
 
-test("example config is valid JSON with at least one route and no real video titles", () => {
+test("example config is structurally valid: routes present, every parse_mode known", () => {
   const cfg = loadConfig("corpus.config.example.json");
-  assert.ok(cfg.routes.length >= 1);
-  // Guard against re-introducing identifying patterns: the example must stay generic.
-  const blob = JSON.stringify(cfg).toLowerCase();
-  for (const banned of ["vaati", "smough", "ironeye", "ian", "jack"]) {
-    assert.ok(!blob.includes(banned), `example config leaked "${banned}"`);
+  assert.ok(cfg.routes.length >= 1, "example config should have at least one route");
+  const modes = new Set(["chapter", "number_inline", "llm_lore", "skip"]);
+  for (const r of cfg.routes) {
+    assert.ok(modes.has(r.parse_mode), `unknown parse_mode "${r.parse_mode}"`);
+    assert.ok(typeof r.pattern === "string" && r.pattern.length > 0, "route needs a pattern");
+    assert.ok(typeof r.annotation_kind === "string" && r.annotation_kind.length > 0, "route needs an annotation_kind");
   }
 });
+// NOTE: there is deliberately no "contains no sensitive words" assertion here.
+// Such a check can only work by embedding the very strings it guards against,
+// which (a) would ship those strings in this public file and (b) would make any
+// repo-wide leak grep hit this detector instead of real leaks. The clean-room
+// privacy sweep lives in the maintainer's release process, not in a committed test.
