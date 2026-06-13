@@ -1,0 +1,9 @@
+{
+  "routes": [
+    { "pattern": "location|where to find", "parse_mode": "chapter", "annotation_kind": "location", "entity": "weapon", "source_kind": "location_guide" },
+    { "pattern": "ranking|tier list|worst to best", "parse_mode": "number_inline", "annotation_kind": "tier_commentary", "entity": "weapon", "source_kind": "ranking" },
+    { "pattern": "lore|story|explained", "parse_mode": "llm_lore", "annotation_kind": "lore_note", "source_kind": "lore_narrative" },
+    { "pattern": "etiquette|unwritten rules|community", "parse_mode": "llm_lore", "annotation_kind": "community_opinion", "source_kind": "community" },
+    { "pattern": "scratch|draft|notes", "parse_mode": "skip", "annotation_kind": "lore_note", "source_kind": "" }
+  ]
+}
