@@ -1,0 +1,27 @@
+{
+  "name": "elden-ring-mcp",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "MCP server exposing Elden Ring (base + Shadow of the Erdtree) weapon/spell/talisman/armor data, with an optional bring-your-own-corpus ingestion pipeline for lore, tier-takes and community notes. SQLite-backed; game data bootstrapped from eldenring.fanapis.com plus a curated SotE delta.",
+  "license": "MIT",
+  "bin": { "elden-ring-mcp": "src/server.ts" },
+  "scripts": {
+    "start": "tsx src/server.ts",
+    "bootstrap": "tsx src/bootstrap.ts",
+    "load-sote": "tsx src/load-sote.ts",
+    "ingest": "tsx ingest/run.ts",
+    "test": "tsx --test tests/*.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "better-sqlite3": "^12.9.0",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0",
+    "@types/node": "^24.0.0",
+    "@types/better-sqlite3": "^7.6.0"
+  }
+}

@@ -1,0 +1,15 @@
+elden-ring-mcp — NOTICE
+
+This is an unaffiliated fan project. "Elden Ring" and all game content,
+names, and assets are the property of FromSoftware, Inc. and Bandai Namco
+Entertainment. This project uses game data in the long-standing tradition of
+community wikis and is not endorsed by or associated with the rights holders.
+
+The MIT licence covers ONLY the code in this repository. It does not grant any
+right to game assets or to any third-party content a user may ingest.
+
+This repository ships NO video-transcript-derived content. The lore / tier-take
+/ community-vibe tools are inert until a user supplies their own corpus through
+the ingestion pipeline. Every annotation row carries a `source` field so that
+any derived commentary is attributed to its origin; users who ingest third
+parties' transcripts are responsible for that use.
