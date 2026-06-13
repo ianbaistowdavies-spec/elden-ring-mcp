@@ -239,7 +239,7 @@ server.registerTool(
   "get_lore",
   {
     description:
-      "Returns sourced lore notes (narrative backstory, significance, relationships, cosmological role) for an Elden Ring entity. Extracted from Vaatividya, SmoughTown, The Brother's Code, and other lore channels. Use when the user asks about the story, background, or lore significance of a boss, character, faction, location, or concept. Not a stats tool — use get_item_details for numbers.",
+      "Returns sourced lore notes (narrative backstory, significance, relationships, cosmological role) for an Elden Ring entity, drawn from whatever lore corpus has been ingested (see the project README — none ships by default). Each note carries its source for attribution. Use when the user asks about the story, background, or lore significance of a boss, character, faction, location, or concept. Not a stats tool — use get_item_details for numbers.",
     inputSchema: {
       name: z.string().describe("Entity name (e.g. 'Marika', 'Erdtree', 'Ranni', 'Frenzied Flame')"),
       entity_type: z.enum(["boss", "npc", "location", "spell", "weapon", "talisman", "armor", "concept", "faction"]).optional()
