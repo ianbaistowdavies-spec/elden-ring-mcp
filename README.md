@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/ianbaistowdavies-spec-elden-ring-mcp-badge.png)](https://mseep.ai/app/ianbaistowdavies-spec-elden-ring-mcp)
+
 # elden-ring-mcp
 
 MCP server exposing Elden Ring (base game + Shadow of the Erdtree) weapon, spell, talisman, and armour data — with an optional bring-your-own-corpus ingestion pipeline for lore, tier-takes, and community notes.
